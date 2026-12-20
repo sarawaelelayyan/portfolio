@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara Wael Elayyan — Architectural Portfolio</title>
+<meta name="claude:search" content="An architect's portfolio website in the manner of a leading architecture studio: full-screen image slider, clear Work, About and Contact sections, a project grid, and project pages with interactive step-through viewers for design sequences, a magnifier for drawings and a full-resolution image viewer. Black and white interface with the work in full colour.">
+<meta name="description" content="Sara Wael Elayyan — Architectural Engineering graduate, The University of Jordan. Architectural, urban, interior and technical drawing projects, including the adaptive reuse of Amman's Hejaz Railway Station.">
+<meta name="author" content="Sara Wael Elayyan">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sara Wael Elayyan — Architectural Portfolio">
+<meta property="og:description" content="Architectural Engineering graduate, The University of Jordan. Contextual design, spatial experience, materiality and human-centered architecture.">
+<meta name="theme-color" content="#1f1f1f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sara Wael Elayyan","jobTitle":"Architectural Engineer","email":"sarawaelelayyan@gmail.com","telephone":"+962799823597","address":{"@type":"PostalAddress","addressLocality":"Amman","addressCountry":"JO"},"alumniOf":{"@type":"CollegeOrUniversity","name":"The University of Jordan"}}</script>
+<style>@font-face{font-family:"Inter Tight";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-tight-latin-400-normal.woff2) format("woff2")}@font-face{font-family:"Inter Tight";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-tight-latin-500-normal.woff2) format("woff2")}@font-face{font-family:"Inter Tight";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-tight-latin-600-normal.woff2) format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}</style>
+<style>
+:root{color-scheme:dark;--w:#1f1f1f;--k:#f2f2f2;--g:#9a9a9a;--g2:#7d7d7d;--l:#363636;--p:#2a2a2a;--fd:"Inter Tight","Helvetica Neue",Helvetica,Arial,sans-serif;--fb:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;--e:cubic-bezier(.2,.7,.1,1);--hh:68px;--px:clamp(18px,3.6vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--hh) + 56px)}
+body{margin:0;background:var(--w);color:var(--k);font:400 16px/1.65 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+h1,h2,h3{margin:0;font-family:var(--fd);font-weight:500;letter-spacing:-.025em}
+.pd{padding-inline:var(--px)}
+.sm{font-size:13px;color:var(--g)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--k);color:var(--w);padding:10px 14px;z-index:99}.skip:focus{left:8px}
+img.ld{opacity:0;transition:opacity .7s var(--e)}img.ld.ok{opacity:1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+.hd{position:fixed;top:0;left:0;right:0;height:var(--hh);z-index:40;display:flex;align-items:center;justify-content:space-between;padding-inline:var(--px);transition:background .35s,color .35s,border-color .35s;border-bottom:1px solid transparent;color:var(--k);background:rgba(31,31,31,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hd.ov{background:transparent;color:var(--w)}
+.hd.ov.sc,.hd.open{background:rgba(31,31,31,.94);color:var(--k);border-color:var(--l)}
+.hd:not(.ov){border-color:var(--l)}
+.br{font-family:var(--fd);font-weight:600;font-size:16px;letter-spacing:-.01em;line-height:1.1}
+.br span{display:block;font-weight:400;font-size:12.5px;letter-spacing:0;opacity:.7;font-family:var(--fb)}
+.nv{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px);font-size:14px}
+.nv>a,.nv>button{padding:10px 0;position:relative}
+.nv>a::after,.nv>button::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--e)}
+.nv>a:hover::after,.nv>button:hover::after,.nv>[aria-current]::after,.nv>button[aria-expanded=true]::after{transform:scaleX(1)}
+.cvb{border:1px solid currentColor;padding:9px 18px!important;border-radius:999px}
+.cvb::after{display:none}
+.cvb[aria-disabled=true]{opacity:.45;pointer-events:none}
+#mb{display:none;width:44px;height:44px;place-content:center;gap:6px}
+#mb i{display:block;width:22px;height:1.5px;background:currentColor;transition:transform .3s}
+.hd.open #mb i:first-child{transform:translateY(3.75px) rotate(45deg)}.hd.open #mb i:last-child{transform:translateY(-3.75px) rotate(-45deg)}
+.mega{position:fixed;top:var(--hh);left:0;right:0;z-index:39;background:var(--w);border-bottom:1px solid var(--l);padding:28px var(--px) 34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(18px,2.4vw,36px);transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .3s,transform .4s var(--e),visibility 0s .3s}
+.mega.on{opacity:1;transform:none;visibility:visible;transition:opacity .3s,transform .4s var(--e)}
+.mega a{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center}
+.mega img{width:96px;height:68px;object-fit:cover;background:var(--p);border-radius:8px}
+.mega b{font-family:var(--fd);font-weight:500;font-size:15.5px;line-height:1.25;display:block;letter-spacing:-.01em}
+.mega a:hover b{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.mega .all{grid-column:1/-1;border-top:1px solid var(--l);padding-top:18px;font-size:14px;display:block}
+.mm{display:none}
+@media(max-width:900px){
+  .nv{display:none}#mb{display:grid}
+  .mega{display:none}
+  .mm{display:block;position:fixed;inset:var(--hh) 0 0;z-index:39;background:var(--w);padding:20px var(--px) 40px;overflow-y:auto;transform:translateY(-10px);opacity:0;visibility:hidden;transition:opacity .3s,transform .4s var(--e),visibility 0s .3s}
+  .mm.on{opacity:1;transform:none;visibility:visible;transition:opacity .3s,transform .4s var(--e)}
+  .mm a{display:block;font-family:var(--fd);font-size:30px;font-weight:500;letter-spacing:-.025em;padding:10px 0;border-bottom:1px solid var(--l)}
+  .mm .s{font-size:17px;padding:9px 0}
+  .mm .sm{margin:22px 0 4px}
+}
+</style>
+<header class="hd" id="hd">
+  <a class="br" href="#home">Sara Wael Elayyan<span>Architectural Engineer</span></a>
+  <nav class="nv" aria-label="Main">
+    <button id="wk" aria-expanded="false" aria-controls="mega">Work</button>
+    <a href="#about" data-r="about">About</a>
+    <a href="#contact" data-r="contact">Contact</a>
+    <a class="cvb" id="cvB" href="#" target="_blank" rel="noopener" aria-disabled="true">Download CV</a>
+  </nav>
+  <button id="mb" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button>
+</header>
+<div class="mega" id="mega" role="region" aria-label="Projects"></div>
+<nav class="mm" id="mm" aria-label="Mobile"></nav>
+
+<main id="main" tabindex="-1" style="outline:none"></main>
+
+<style>
+.v{animation:vin .55s var(--e)}
+@keyframes vin{from{opacity:0}to{opacity:1}}
+.hero{position:relative;height:100svh;min-height:560px;background:#111;color:var(--w);overflow:hidden}
+.sl{position:absolute;inset:0;opacity:0;transition:opacity 1.5s var(--e)}
+.sl.on{opacity:1}
+.sl img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);transition:transform 9s linear}
+.sl.on img{transform:none}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 48%,rgba(0,0,0,.66));pointer-events:none}
+.hc{position:absolute;inset:auto 0 0 0;z-index:2;padding:0 var(--px) clamp(28px,5vh,56px);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.hc h1{font-size:clamp(44px,7vw,116px);line-height:.94;font-weight:500;letter-spacing:-.045em}
+.hc p{margin:18px 0 0;font-size:clamp(15px,1.15vw,18px);line-height:1.5;max-width:48ch;color:#ececec}
+.ha{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;font-size:14px;border:1px solid currentColor;border-radius:999px;transition:background .25s,color .25s,border-color .25s}
+.b.f{background:#fff;color:#111;border-color:#fff}.b.f:hover{background:transparent;color:#fff}
+.b.o:hover{background:#fff;color:#111;border-color:#fff}
+.b.dk{background:var(--k);color:var(--w);border-color:var(--k)}.b.dk:hover{background:var(--w);color:var(--k)}
+.b.lt:hover{background:var(--k);color:var(--w);border-color:var(--k)}
+.b[aria-disabled=true]{opacity:.4;pointer-events:none}
+.b svg{width:15px;height:15px}
+.hs{display:flex;flex-direction:column;align-items:flex-end;gap:12px;font-size:13px}
+.hs a{max-width:34ch;text-align:right;border-bottom:1px solid rgba(255,255,255,.55);padding-bottom:2px}
+.hs .ct{display:flex;align-items:center;gap:10px;font-variant-numeric:tabular-nums}
+.hs button{width:44px;height:44px;border:1px solid rgba(255,255,255,.6);border-radius:50%;display:grid;place-items:center}
+.hs button:hover{background:#fff;color:#111}
+.hs .bar{width:120px;height:1px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.hs .bar i{position:absolute;inset:0;background:#fff;transform-origin:left;transform:scaleX(0)}
+.hs .bar i.run{animation:pg 6.5s linear forwards}
+@keyframes pg{to{transform:scaleX(1)}}
+@media(max-width:760px){.hc{grid-template-columns:minmax(0,1fr)}.hs{align-items:flex-start}.hs a{display:none}}
+.sec{padding-top:clamp(80px,11vw,160px)}
+.shd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid var(--l);margin-bottom:clamp(28px,4vw,52px)}
+.shd h2{font-size:clamp(22px,2.4vw,38px);line-height:1.1;text-transform:uppercase;letter-spacing:.28em;font-weight:500}
+.ab2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(28px,5vw,96px);align-items:start}
+@media(max-width:900px){.ab2{grid-template-columns:minmax(0,1fr)}}
+.ab2 .lead{font-family:var(--fd);font-size:clamp(22px,2.2vw,34px);line-height:1.25;letter-spacing:-.02em;margin:0}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;margin-top:8px}
+@media(max-width:560px){.kv{grid-template-columns:minmax(0,1fr)}}
+.kv div{padding:16px 0;border-bottom:1px solid var(--l)}
+.kv .sm{display:block;margin-bottom:4px}
+.kv p{margin:0;font-size:15px;line-height:1.5}
+.ab2 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.wg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-inline:calc(-1*var(--px))}
+@media(max-width:900px){.wg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.wg{grid-template-columns:minmax(0,1fr)}}
+.wc{position:relative;display:block;aspect-ratio:3/4.2;overflow:hidden;background:#111}
+@media(max-width:560px){.wc{aspect-ratio:4/5}}
+.wc[hidden]{display:none}
+.wc img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--e),filter .6s}
+.wc::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62),rgba(0,0,0,.08) 45%,rgba(0,0,0,.5));transition:opacity .5s}
+.wc:hover img{transform:scale(1.06)}
+.wc:hover::after{opacity:.55}
+.wc .ot{position:absolute;left:clamp(18px,2vw,30px);right:clamp(18px,2vw,30px);top:clamp(20px,2.4vw,34px);z-index:2;color:#fff;font-family:var(--fd);font-weight:500;font-size:clamp(14px,1.15vw,17px);line-height:1.35;text-transform:uppercase;letter-spacing:.08em}
+.wc .no{position:absolute;right:clamp(18px,2vw,30px);bottom:clamp(20px,2.4vw,30px);z-index:2;color:#fff;font-size:13px;font-variant-numeric:tabular-nums;opacity:.8}
+.wc .vc{position:absolute;left:clamp(16px,1.8vw,28px);bottom:clamp(20px,2.4vw,30px);z-index:2;color:#fff;writing-mode:vertical-rl;transform:rotate(180deg);font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;opacity:.85}
+.wc .zm{position:absolute;left:50%;top:50%;z-index:2;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:rgba(255,255,255,.92);color:#111;display:grid;place-items:center;font-size:12px;opacity:0;transform:scale(.7);transition:opacity .35s,transform .45s var(--e)}
+.wc:hover .zm,.wc:focus-visible .zm{opacity:1;transform:none}
+@media(hover:none){.wc .zm{display:none}}
+.flt{display:flex;flex-wrap:wrap;gap:6px}
+.flt button{padding:9px 16px;border:1px solid var(--l);border-radius:999px;font-size:13px;transition:border-color .2s,background .2s,color .2s}
+.flt button:hover{border-color:var(--k)}
+.flt button[aria-pressed=true]{background:#f2f2f2;color:#111;border-color:#f2f2f2}
+.cta{background:#151515;color:#f2f2f2;margin-top:clamp(96px,12vw,176px);padding:clamp(64px,9vw,128px) var(--px) 28px}
+.cta h2{font-size:clamp(44px,7.4vw,128px);line-height:.92;letter-spacing:-.045em}
+.cta .sub{font-size:clamp(16px,1.3vw,19px);color:#bdbdbd;margin:20px 0 0;max-width:44ch}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:clamp(40px,6vw,80px);border-top:1px solid #333;padding-top:22px}
+@media(max-width:760px){.cg{grid-template-columns:minmax(0,1fr)}}
+.cg .sm{color:var(--g2);display:block;margin-bottom:6px}
+.cg a,.cg .v2{font-family:var(--fd);font-size:clamp(20px,1.9vw,28px);letter-spacing:-.02em}
+.cg a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--e)}
+.cg a:hover{background-size:100% 1px}
+.cpy{display:block;margin-top:10px;font-size:13px;color:var(--g2);min-height:32px}.cpy:hover{color:#fff}
+.cta .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:clamp(56px,7vw,104px);font-size:12.5px;color:var(--g2);border-top:1px solid #333;padding-top:18px}
+</style>
+
+<style>
+.pjh0{position:relative;height:88svh;min-height:480px;background:#111;overflow:hidden;cursor:zoom-in}
+.pjh0 img{width:100%;height:100%;object-fit:cover}
+.pjh0::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.3),rgba(0,0,0,0) 25%,rgba(0,0,0,0) 55%,rgba(0,0,0,.6));pointer-events:none}
+.pjh0 .cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 var(--px) clamp(24px,4vh,44px);color:var(--w)}
+.pjh0 .cap .sm{color:#ddd}
+.pjh0 h1{max-width:22ch!important;font-size:clamp(28px,4.2vw,68px);line-height:1.08;letter-spacing:.12em;text-transform:uppercase;font-weight:500;margin-top:10px;max-width:16ch;white-space:pre-line}
+.pji{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px clamp(28px,5vw,96px);padding-top:clamp(48px,6vw,96px)}
+@media(max-width:900px){.pji{grid-template-columns:minmax(0,1fr)}}
+.pji .tx2 p{margin:0 0 1.05em;font-size:clamp(16.5px,1.2vw,18.5px);line-height:1.65;max-width:62ch}
+.pji .tx2 p:first-child{font-family:var(--fd);font-size:clamp(21px,1.9vw,29px);line-height:1.3;letter-spacing:-.02em}
+.mtb{margin:0;border-top:1px solid var(--k);align-self:start}
+.mtb div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:13px 0;border-bottom:1px solid var(--l);font-size:14.5px;line-height:1.45}
+.mtb dt{color:var(--g)}.mtb dd{margin:0}
+.toc{position:sticky;top:var(--hh);z-index:20;background:rgba(31,31,31,.94);border-bottom:1px solid var(--l);margin-top:clamp(56px,7vw,104px)}
+.toc .in{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;white-space:nowrap;padding-block:10px}
+.toc .in::-webkit-scrollbar{display:none}
+.toc button{padding:8px 14px;font-size:13px;color:var(--g);border:1px solid transparent;border-radius:999px;flex:none;transition:color .2s,border-color .2s}
+.toc button:hover{color:var(--k)}
+.toc button.on{color:var(--k);border-color:var(--k)}
+.toc .pr{position:absolute;left:0;bottom:-1px;height:1px;background:var(--k);width:0}
+.gs{padding-top:clamp(64px,8vw,128px)}
+.sp{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px clamp(24px,3.6vw,64px);align-items:start}
+.sp.r{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}.sp.r .tx{order:-1}
+.tx{position:sticky;top:calc(var(--hh) + 80px)}
+@media(max-width:900px){.sp,.sp.r{grid-template-columns:minmax(0,1fr)}.sp .tx{order:-1;position:static}}
+.tx .no,.fwh .no{font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.tx h2,.fwh h2{font-size:clamp(17px,1.5vw,23px);line-height:1.3;margin-top:8px;text-transform:uppercase;letter-spacing:.18em;font-weight:500}
+.tx .bd{margin-top:18px;font-size:15.5px;line-height:1.7;color:#cfcfcf}
+.tx .bd p{margin:0 0 1em}
+.tx .bd strong{font-weight:500;color:var(--k)}
+.fwh{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px clamp(24px,3.6vw,64px);margin-bottom:clamp(20px,2.6vw,36px)}
+.fwh .bd{font-size:15.5px;line-height:1.7;color:#cfcfcf;columns:2 300px;column-gap:44px}
+.fwh .bd p{margin:0 0 1em;break-inside:avoid}
+.fwh.nb{display:block}
+@media(max-width:760px){.fwh{grid-template-columns:minmax(0,1fr)}}
+.fig{margin:0;position:relative;cursor:zoom-in;background:var(--w)}
+.fig img{width:100%}
+.fig figcaption{font-size:13px;color:var(--g);padding-top:10px}
+.fr{outline:1px solid var(--l);outline-offset:-1px;background:#fff}
+.fr figcaption{background:var(--w)}
+.ims{display:flex;flex-direction:column;gap:clamp(12px,1.6vw,24px)}
+.ims .fig img{max-height:88vh;width:auto;max-width:100%;margin-inline:auto}
+.car{position:relative}
+.trk{display:flex;gap:clamp(10px,1.2vw,18px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth;margin-inline:calc(-1*var(--px));padding-inline:var(--px);scroll-padding-inline:var(--px)}
+.trk::-webkit-scrollbar{display:none}
+.trk .fig{flex:none;height:min(66vh,620px);scroll-snap-align:start;border-radius:12px;overflow:hidden}
+.trk .fig img{height:100%;width:auto;max-width:none}
+@media(max-width:700px){.trk .fig{height:auto;width:86vw}.trk .fig img{width:100%;height:auto}}
+.cbar{display:flex;align-items:center;gap:10px;margin-top:18px}
+.cbar button{width:48px;height:48px;border:1px solid var(--k);border-radius:50%;display:grid;place-items:center;transition:background .2s,color .2s}
+.cbar button:hover{background:var(--k);color:var(--w)}
+.cbar .cc{font-size:13px;color:var(--g);font-variant-numeric:tabular-nums;margin-left:8px}
+.cbar .tr{flex:1;height:1px;background:var(--l);position:relative;margin-left:12px}
+.cbar .tr i{position:absolute;left:0;top:0;bottom:0;background:var(--k);transition:width .3s}
+.bl{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px clamp(24px,3.6vw,64px);margin-top:clamp(20px,2.6vw,32px);padding-top:20px;border-top:1px solid var(--l)}
+.bl .bd{columns:2 300px;column-gap:44px;font-size:15.5px;line-height:1.7;color:#cfcfcf}.bl .bd p{margin:0 0 1em;break-inside:avoid}
+@media(max-width:760px){.bl{grid-template-columns:minmax(0,1fr)}}
+.jr{display:flex;gap:clamp(8px,1vw,14px)}
+.jr+.jr{margin-top:clamp(8px,1vw,14px)}
+.jr .fig{flex:var(--ar) 1 0}
+@media(max-width:700px){.jr{flex-direction:column}.jr .fig{flex:none}}
+.lens{position:fixed;width:220px;height:220px;border-radius:50%;pointer-events:none;z-index:30;border:1px solid #fff;background-color:#fff;background-repeat:no-repeat;box-shadow:0 10px 40px rgba(0,0,0,.18);opacity:0;transition:opacity .2s;transform:translate(-50%,-50%)}
+.lens.on{opacity:1}
+@media(hover:none){.lens{display:none}}
+.hint{font-size:12.5px;color:var(--g);margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+@media(hover:none){.hint .dk{display:none}}
+.vw{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:24px clamp(24px,3.6vw,64px);align-items:start}
+@media(max-width:900px){.vw{grid-template-columns:minmax(0,1fr)}}
+.stg{position:relative;border:1px solid var(--l);border-radius:12px;cursor:zoom-in;overflow:hidden;background:#fff}
+.stg img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .55s var(--e);padding:clamp(8px,1.2vw,18px)}
+.stg img.on{opacity:1}
+.stg .lb2{position:absolute;left:14px;top:12px;z-index:2;font-size:13px;background:#fff;color:#111;padding:4px 8px}
+.stl{list-style:none;margin:0;padding:0;border-top:1px solid var(--k)}
+.stl button{display:grid;grid-template-columns:34px minmax(0,1fr);width:100%;text-align:left;padding:10px 0;border-bottom:1px solid var(--l);font-size:14.5px;line-height:1.35;color:var(--g);transition:color .2s,padding .3s var(--e)}
+.stl button span{font-size:12px;font-variant-numeric:tabular-nums;padding-top:2px}
+.stl button:hover{color:var(--k)}
+.stl button[aria-current]{color:var(--k);padding-left:6px;font-weight:500}
+.stc{display:flex;gap:8px;margin-top:16px;align-items:center}
+.stc button{min-width:44px;height:44px;border:1px solid var(--k);border-radius:999px;padding:0 16px;font-size:13.5px;transition:background .2s,color .2s}
+.stc button:hover{background:var(--k);color:var(--w)}
+.stc .pg2{margin-left:auto;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.stb{height:2px;background:var(--l);margin-top:16px;position:relative}
+.stb i{position:absolute;inset:0 auto 0 0;background:var(--k);transition:width .45s var(--e)}
+.leg{margin-top:18px;border:1px solid var(--l);border-radius:12px;padding:12px;cursor:zoom-in;background:#fff;display:inline-block}
+.pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,26px);margin-top:clamp(96px,12vw,176px);border-top:1px solid var(--k);padding-top:22px}
+.pn a{display:block}
+.pn .im{aspect-ratio:16/9;overflow:hidden;background:var(--p);margin-top:12px;border-radius:12px}
+.pn .im img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--e)}
+.pn a:hover .im img{transform:scale(1.04)}
+.pn b{display:block;font-family:var(--fd);font-weight:500;font-size:clamp(18px,1.8vw,26px);letter-spacing:-.02em;line-height:1.15;margin-top:12px}
+@media(max-width:640px){.pn{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<style>
+.abt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px clamp(28px,5vw,96px);padding-top:calc(var(--hh) + clamp(48px,7vw,104px));align-items:start}
+@media(max-width:900px){.abt{grid-template-columns:minmax(0,1fr)}}
+.abt h1{font-size:clamp(52px,7vw,120px);line-height:.92;letter-spacing:-.045em}
+.abt .pic{margin-top:32px;border-radius:12px;overflow:hidden}
+.abt .lead{font-family:var(--fd);font-size:clamp(21px,2vw,30px);line-height:1.32;letter-spacing:-.02em;margin:0}
+.abt .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.sch{margin-top:clamp(44px,5vw,72px);border-top:1px solid var(--k)}
+.sch details{border-bottom:1px solid var(--l)}
+.sch summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;cursor:pointer;font-family:var(--fd);font-size:clamp(19px,1.6vw,24px);letter-spacing:-.02em;font-weight:500}
+.sch summary::-webkit-details-marker{display:none}
+.sch summary i{width:32px;height:32px;border:1px solid var(--l);border-radius:50%;display:grid;place-items:center;flex:none;font-style:normal;transition:transform .35s var(--e),background .2s}
+.sch details[open] summary i{transform:rotate(45deg);background:var(--k);color:var(--w);border-color:var(--k)}
+.sch .bx{padding:0 0 24px}
+.sch h2{font-family:var(--fb);font-size:13px;font-weight:500;letter-spacing:0;color:var(--g);padding-top:3px}
+.sch p{margin:0 0 4px;font-size:16px;line-height:1.5}
+.sch .s{color:var(--g);font-size:14.5px}
+.sch ul{margin:8px 0 0;padding:0;list-style:none}
+.sch li{font-size:15px;line-height:1.6;padding-left:16px;position:relative}
+.sch li::before{content:"";position:absolute;left:0;top:.8em;width:8px;height:1px;background:var(--k)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{border:1px solid var(--l);border-radius:999px;padding:6px 14px;font-size:14px}
+.pjs{padding-top:calc(var(--hh) + clamp(40px,6vw,88px))}
+</style>
+
+<style>
+#lb{position:fixed;inset:0;z-index:60;background:var(--w);display:flex;flex-direction:column}
+#lb[hidden]{display:none}
+.lbb{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px;padding:0 var(--px);border-bottom:1px solid var(--l);font-size:14px}
+.lbb .t{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lbb .c{display:flex;gap:6px;flex:none}
+.lbb button{min-width:44px;height:44px;padding:0 16px;border:1px solid var(--k);border-radius:999px}
+.lbb button:hover{background:var(--k);color:var(--w)}
+.lbs{flex:1;overflow:auto;display:flex;align-items:center;justify-content:center;padding:clamp(8px,2vw,24px);cursor:zoom-in}
+.lbs img{max-width:100%;max-height:100%;object-fit:contain}
+.lbs.z{display:block;cursor:zoom-out;padding:0}
+.lbs.z img{max-width:none;max-height:none}
+</style>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lbb"><span class="t" id="lbt"></span><div class="c"><button id="lbp" aria-label="Previous image">‹</button><button id="lbn" aria-label="Next image">›</button><button id="lbz">Zoom</button><button id="lbx">Close</button></div></div>
+  <div class="lbs" id="lbs"><img id="lbi" alt=""></div>
+</div>
+<div class="lens" id="lens" aria-hidden="true"></div>
+
+<script>
+{
+const D={"projects": [{"slug": "hejaz-station", "toc": "Civic Repositioning — Hejaz Railway Station", "cat": "Architectural Design", "start": "04", "meta": [["Location", "Amman Station, Amman, Jordan"], ["Typology", "Adaptive reuse — civic destination"], ["Program", "Transit, culture, education, commerce"], ["Framework", "Robert Venturi’s “difficult whole”"], ["Strategy", "Permanent armature + reversible tectonic layer"]], "tag": "Graduation project", "hero": {"img": "p04", "w": 4007, "h": 2340, "mw": 2200, "content": [{"type": "h", "text": "Civic Repositioning — Hejaz Railway Station"}, {"type": "p", "text": "This project repositions the Hijaz Railway Station within contemporary civic life, transforming it from an isolated infrastructural enclave into an active urban and civic destination."}, {"type": "p", "text": "It questions how an inherited place can operate in the present without becoming a replica of its past. Informed by Robert Venturi’s concept of the “difficult whole,” the project understands the station as a layered condition of complexity and contradiction, where infrastructural, historical, and civic elements are reorganized into a coherent architectural narrative."}, {"type": "p", "text": "Through a binary spatial logic, the design deliberately stages contrasting conditions to intensify spatial experience and preserve the legibility of difference between memory, intervention, and contemporary use."}]}, "groups": [{"title": "Chronological Developments", "text": [{"type": "p", "text": "Amman Station, established in 1903 as part of the Hejaz Railway, holds significant historical value as one of the key stations that shaped the early urban fabric of East Amman."}, {"type": "p", "text": "Once a major transportation and social node, the site gradually lost its central role and became disconnected and underused."}, {"type": "p", "text": "Its layered history, architectural traces, and unrealized civic potential made it a strong choice for repositioning within contemporary urban life."}], "imgs": [{"img": "img/p05", "w": 3901, "h": 2340, "mw": 2200, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Shifted Urban node", "text": [{"type": "p", "text": "This site is not a fixed architectural object but a shifting urban ground, defined by layers that change over time — heritage, circulation, institutional presence, political influence, social life, and mobility networks. No single layer holds permanently; each reshapes the site’s role and spatial logic."}, {"type": "p", "text": "This is not a context for singular or permanent definition. It is a city threshold — a ground where programs arrive, transform, and withdraw, leaving traces rather than fixed certainties. In such conditions, architecture cannot impose a static agenda."}, {"type": "p", "text": "It must recognize temporal behavior, engage layered realities, and construct a framework in which permanent elements provide continuity, while adaptable components respond to ongoing change, supporting the site’s evolving public life."}, {"type": "strong", "text": "A site defined by change cannot be approached with a static architectural logic."}], "imgs": [{"img": "img/p06", "w": 3798, "h": 2240, "mw": 2200, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Design Transformation Sequence", "text": [{"type": "p", "text": "The transformation process began with a clear evaluation of the existing site layers. Ottoman and selected British-period buildings were preserved for their historical and architectural value, while deteriorated recent additions and zinc structures were removed because they weakened the spatial quality of the site."}, {"type": "p", "text": "The structure of the 2025 museum building was retained as a reusable framework, while its unsuitable envelope was removed. The program was developed according to the project needs, then organized through the existing Ottoman grid, which became the main reference for the new spatial boxes and interventions. Through lines, planes, and spatial connectors, the design frames movement, directs the user experience, and leads to the final architectural form."}], "imgs": [{"img": "img/seq1", "w": 1864, "h": 752, "mw": 1864, "cap": "Existing Site Conditions", "full": 1}, {"img": "img/seq2", "w": 1785, "h": 752, "mw": 1785, "cap": "Site Layers Analysis", "full": 1}, {"img": "img/seq3", "w": 1799, "h": 752, "mw": 1799, "cap": "Evaluation Strategy", "full": 1}, {"img": "img/seq4", "w": 1864, "h": 766, "mw": 1864, "cap": "Post Removal Condition", "full": 1}, {"img": "img/seq5", "w": 1785, "h": 766, "mw": 1785, "cap": "Programmatic Zoning", "full": 1}, {"img": "img/seq6", "w": 1799, "h": 766, "mw": 1799, "cap": "Spatial Connectors", "full": 1}, {"img": "img/seq7", "w": 1864, "h": 788, "mw": 1864, "cap": "Architectural Articulation", "full": 1}, {"img": "img/seq8", "w": 1785, "h": 788, "mw": 1785, "cap": "Lines and Planes Composition", "full": 1}, {"img": "img/seq9", "w": 1799, "h": 788, "mw": 1799, "cap": "Finalized Form", "full": 1}], "lay": "steps", "per": 2, "after": {"img": "img/p07", "w": 4205, "h": 1847, "mw": 2200, "cap": ""}}, {"title": "Articulation Strategy", "text": [{"type": "p", "text": "The project is organized through a clear articulation system, where each programmatic family is generated through a specific set of spatial operations. Structures with the same function follow the same architectural logic, creating consistency across the intervention while allowing variation in form. Exhibition spaces are articulated through linear masses, defined entry points, shifted segments, and horizontal circulation. Core elements are produced through addition, subtraction, perpendicular planes, bridges, and integrated movement. Viewpoint structures are generated by concentrating the view in one key position, splitting the mass into multiple levels, shifting it across the site, and allowing the surrounding space to form around it. Through this system, every intervention becomes part of a controlled architectural language rather than an isolated object."}], "imgs": [{"img": "g/g08ex", "w": 2722, "h": 546, "mw": 1600, "cap": "Exhibitions Articulation"}, {"img": "g/g08co", "w": 2841, "h": 448, "mw": 1600, "cap": "Cores Articulation"}, {"img": "g/g08vp", "w": 2825, "h": 472, "mw": 1600, "cap": "Viewpoints Articulation"}], "lay": "steps", "per": 2, "after": {"img": "img/p08", "w": 3504, "h": 2182, "mw": 2200, "cap": ""}}, {"title": "Programmatic Strategy & User Circulation", "text": [{"type": "p", "text": "The program is derived from the site’s layered urban condition and its social demands, transforming the station into a civic framework where transit, culture, education, and commerce coexist. Rather than separating functions, the design choreographs their overlap to produce an active public ground. Circulation operates as a spatial narrative: multiple routes, levels, bridges, and visual axes guide users through changing sequences, allowing each visit to reveal new exhibitions, views, and encounters from different perspectives."}], "imgs": [{"img": "g/g09l", "w": 2778, "h": 1126, "mw": 1600, "cap": ""}, {"img": "g/g09r", "w": 2993, "h": 1685, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Plans", "text": [{"type": "p", "text": "Experiential Rhythm Human–Ground Relationship"}, {"type": "p", "text": "The project builds its spatial experience through binary oppositions, where each condition is understood through its contrast: compression and release, enclosure and openness, mystery and clarity. Through movement, the body reads the ground and space as a repeated rhythm, allowing narrow thresholds to unfold into open areas and unclear moments to gradually become legible. This creates a unified experiential identity across the project."}], "imgs": [{"img": "img/p10", "w": 4400, "h": 1480, "mw": 2200, "cap": ""}, {"img": "img/p11", "w": 4400, "h": 1484, "mw": 2200, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Sective", "text": [{"type": "p", "text": "Multiple levels are connected through internal bridges and elevated paths, allowing visual interaction between users across different heights. The section emphasizes a layered spatial experience where movement, visibility, and program overlap within one connected interior environment."}], "imgs": [{"img": "img/p12", "w": 4400, "h": 881, "mw": 2200, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Theory", "text": [{"type": "p", "text": "The project treats the Ottoman station as an architectural langue: a set of spatial rules, proportions, grids, fragments, thresholds, and in– out relationships that form the site’s inherited grammar. The new intervention acts as parole: a contemporary architectural statement generated from that grammar, but not imitating it. Through a diachronic reading, the design recognizes the station as a layered historical palimpsest; through a synchronic reading, it reorganizes these layers into a present civic program. The result is not stylistic continuity, but legible coexistence: the old remains readable as a permanent armature, while the new appears as a distinct, reversible tectonic layer — old as old, new as new."}], "imgs": [], "lay": "stack", "per": 2}, {"title": "Structural Diagram", "text": [], "imgs": [{"img": "g/g13st", "w": 2008, "h": 2414, "mw": 1331, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Adaptive reuse stratigies", "text": [], "imgs": [{"img": "g/g13ar", "w": 2900, "h": 565, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Sustainablity diagram", "text": [], "imgs": [{"img": "g/g13su", "w": 2810, "h": 1160, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Flexibility & Reversibility", "text": [{"type": "p", "text": "The transformation process began with a clear evaluation of the existing site layers. Ottoman and selected British-period buildings were preserved for their historical and architectural value, while deteriorated recent additions and zinc structures were removed because they weakened the spatial quality of the site."}], "imgs": [{"img": "g/g13fl", "w": 1917, "h": 518, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Elevations", "text": [{"type": "p", "text": "The elevations reveal a layered dialogue between existing and new. The old station fabric remains legible as a historic armature, while the new interventions are expressed as distinct contemporary layers through depth, shadow, material contrast, and tectonic separation — keeping the old as old and the new as new."}], "imgs": [{"img": "g/g14el", "w": 2921, "h": 964, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Perspective", "text": [], "imgs": [{"img": "g/g14p1", "w": 1711, "h": 1971, "mw": 1389, "cap": ""}, {"img": "g/g14p2", "w": 1591, "h": 1894, "mw": 1344, "cap": ""}, {"img": "img/p15-1", "w": 2313, "h": 1614, "mw": 1400, "cap": ""}, {"img": "img/p15-2", "w": 2093, "h": 1614, "mw": 1400, "cap": ""}, {"img": "img/p15-3", "w": 2094, "h": 1614, "mw": 1400, "cap": ""}, {"img": "img/p16-1", "w": 1193, "h": 2023, "mw": 826, "cap": ""}, {"img": "img/p16-2", "w": 2919, "h": 1658, "mw": 1400, "cap": ""}, {"img": "img/p16-3", "w": 2194, "h": 1693, "mw": 1400, "cap": ""}], "lay": "rows", "per": 2}]}, {"slug": "iraq-al-amir", "toc": "Boutique Retreat — Iraq Al-Amir", "cat": "Architectural Design", "start": "17", "meta": [["Location", "Iraq Al-Amir, Amman Governorate, Jordan"], ["Typology", "Boutique hotel"], ["Concept", "Spatial progression as storytelling"], ["Strategies", "Insertion, weaving, wrapping, parasite-stacking, façade retention"]], "hero": {"img": "p17", "w": 4007, "h": 2340, "mw": 2200, "content": [{"type": "h", "text": "Boutique Retreat — Iraq Al-Amir"}, {"type": "p", "text": "The project is situated in Iraq Al-Amir, within the Amman Governorate of Jordan. The project lies in a site distinguished by its rich agricultural heritage and historical significance. It is carefully placed within a landscape that holds existing building structures of cultural value alongside cultivated land that the design seeks to conserve and honor. The hotel emerges as an architectural response that both embraces and reflects the unique cultural fabric of the area, enhancing the connection between built form, landscape, and community."}]}, "groups": [{"title": "User Circulation mapping", "text": [{"type": "p", "text": "At the core of the design is the concept of spatial progression as a means of storytelling The architecture unfolds through a carefully composed sequence of spaces, beginning with different spaces that introduce the local heritage and context. From this starting point, the experience flows into interactive environments where guests engage directly with tradition and communal practices As the journey continues, the architecture guides visitors toward areas of quiet reflection and social gathering.The built form negotiates its presence with sensitivity, balancing new and existing, open and enclosed, public and intimate.Circulation transcends mere function to become an experiential sequence that reveal the character of the surrounding landscape and built environment."}], "imgs": [{"img": "g/g18a", "w": 2986, "h": 834, "mw": 1600, "cap": ""}, {"img": "g/g18b", "w": 2996, "h": 934, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Plans", "text": [{"type": "p", "text": "The plan is organized as a segmented spatial system generated along multiple axes, with the main movement structured through two primary circulation lines. Rather than forming one continuous mass, the project breaks into a sequence of zones, each operating like a small hara with its own activity, threshold, and courtyard. Roof elements and transitional paths stitch these fragments together, allowing users to move from one cluster to another through shaded passages, pauses, and open courts. Each zone holds its own plaza or courtyard, creating a rhythm of movement, gathering, and discovery inspired by the logic of traditional neighborhoods."}], "imgs": [{"img": "g/g19all", "w": 2887, "h": 1215, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Elevations", "text": [], "imgs": [{"img": "g/g20e", "w": 2882, "h": 1084, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Sections", "text": [], "imgs": [{"img": "g/g20s", "w": 2828, "h": 1253, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Adaptive reuse stratigies", "text": [], "imgs": [{"img": "g/g21ar", "w": 2904, "h": 1578, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Technical details", "text": [], "imgs": [{"img": "g/g21t", "w": 2434, "h": 1155, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Perspective", "text": [], "imgs": [{"img": "img/p22-1", "w": 1633, "h": 1658, "mw": 1379, "cap": ""}, {"img": "img/p22-2", "w": 2481, "h": 1679, "mw": 1400, "cap": ""}, {"img": "img/p22-3", "w": 2419, "h": 1651, "mw": 1400, "cap": ""}], "lay": "rows", "per": 3}]}, {"slug": "al-muwaqqar", "toc": "A Resilient 15-Minute Urban Framework for Al-Muwaqqar", "cat": "Urban Design", "start": "23", "meta": [["Location", "Al-Muwaqqar"], ["Scale", "Urban district"], ["Concept", "Resilient 15-minute neighbourhood"], ["Systems", "Mixed-use zoning, complete streets, blue-green corridors, multi-modal connectivity"]], "hero": {"img": "p23", "w": 4007, "h": 2340, "mw": 2200, "content": [{"type": "h", "text": "A Resilient 15-Minute Urban Framework for Al-Muwaqqar"}, {"type": "p", "text": "Transforms Al-Muwaqqar from a fragmented transit edge into a resilient 15-minute urban district. The project uses mixed-use zoning, distributed public amenities, complete streets, blue-green corridors, and multi-modal connectivity to create a walkable, productive, and socially inclusive urban framework. Rather than treating infrastructure, housing, commerce, and landscape as separate systems, the proposal integrates them into one adaptive urban structure that strengthens local life while supporting regional connectivity."}]}, "groups": [{"title": "Design Transformation Sequence", "text": [], "imgs": [{"img": "g/g24s1", "w": 980, "h": 977, "mw": 980, "cap": "Main collector road"}, {"img": "g/g24s2", "w": 953, "h": 1024, "mw": 953, "cap": "Service road"}, {"img": "g/g24s3", "w": 921, "h": 1028, "mw": 921, "cap": "Diagonal roads"}, {"img": "g/g24s4", "w": 1010, "h": 901, "mw": 1010, "cap": "Main green public zone"}, {"img": "g/g24s5", "w": 973, "h": 1116, "mw": 973, "cap": "Central Commercial Hub"}, {"img": "g/g24s6", "w": 928, "h": 905, "mw": 928, "cap": "Mix - use zone"}, {"img": "g/g24s7", "w": 928, "h": 929, "mw": 928, "cap": "Edge Mixed-Use Zone"}, {"img": "g/g24s8", "w": 910, "h": 929, "mw": 910, "cap": "Residential Zone"}, {"img": "g/g24s9", "w": 931, "h": 991, "mw": 931, "cap": "Industrial Zone"}, {"img": "g/g24s10", "w": 1272, "h": 1010, "mw": 1272, "cap": "Further division of zones"}, {"img": "g/g24s11", "w": 977, "h": 836, "mw": 977, "cap": "Division of blocks"}], "lay": "steps", "per": 2, "x": "legend", "after": {"img": "img/p24", "w": 4400, "h": 1041, "mw": 2200, "cap": ""}}, {"title": "Rendered master plan", "text": [], "imgs": [{"img": "g/g25mp", "w": 2687, "h": 2140, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Axonometric view", "text": [], "imgs": [{"img": "g/g25ax", "w": 2834, "h": 1857, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Sectives", "text": [], "imgs": [{"img": "g/g25se", "w": 2099, "h": 2444, "mw": 1374, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Housing plan", "text": [], "imgs": [{"img": "g/g26hp", "w": 2830, "h": 2210, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Housing Typologies", "text": [], "imgs": [{"img": "g/g26ty", "w": 2590, "h": 1546, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Sustainable infrastructure and regulations", "text": [], "imgs": [{"img": "g/g27su", "w": 2458, "h": 1957, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Industrial zones connection", "text": [], "imgs": [{"img": "g/g27in", "w": 2512, "h": 1827, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Transportation plans and regulations", "text": [], "imgs": [{"img": "g/g27tr", "w": 2200, "h": 1778, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural Perspective", "text": [{"type": "p", "text": "A dedicated walkable zone has been integrated for pedestrians and micro-mobility devices, ensuring seamless movement through the neighborhood. This zone passes through the main central park, enhancing connectivity between various areas while prioritizing sustainable mobility."}, {"type": "p", "text": "It facilitates easy access to key destinations, reduces reliance on motorized transport, and encourages healthier, more active lifestyles."}, {"type": "p", "text": "By eliminating vehicular traffic, it contributes to a quieter, safer environment, enhancing the quality of public space. The design fosters social interaction and creates a vibrant, accessible pathway that links the neighborhood’s key zones, promoting both ecological sustainability and community cohesion."}, {"type": "p", "text": "The green belt runs along the main road of the neighborhood, forming a continuous corridor that seamlessly connects various areas. This green space includes parks and recreational zones, providing essential community areas that enhance residents quality of life. The placement of vegetation helps to reduce the urban heat island effect, cooling the environment and offering shade to high-traffic areas. It also functions as a natural stormwater management system, promoting rain garden along it reducing runoff, which mitigates flooding risks. The green belt also fosters biodiversity, creating habitats for local wildlife and supporting ecological balance. the green belt increases accessibility throughout the neighborhood, enhancing connectivity and contributing to sustainable urban development by integrating nature into the urban fabric."}], "imgs": [{"img": "img/p28-1", "w": 1370, "h": 1730, "mw": 1109, "cap": ""}, {"img": "img/p28-2", "w": 1420, "h": 1825, "mw": 1089, "cap": ""}, {"img": "img/p28-3", "w": 2472, "h": 1855, "mw": 1400, "cap": ""}], "lay": "rows", "per": 3}]}, {"slug": "car-parking", "toc": "Technical drawings - Conventional Multi-Story Car Parking", "cat": "Technical Drawings", "start": "29", "meta": [["Location", "The University of Jordan campus"], ["Typology", "Multi-story car parking"], ["Focus", "Clear and organized technical drawings"]], "hero": {"img": "p29", "w": 4400, "h": 1364, "mw": 2200, "content": [{"type": "h", "text": "Technical drawings - Conventional Multi-Story Car Parking"}, {"type": "p", "text": "This project proposes a conventional multi-story car parking facility within the University of Jordan campus, designed to respond to the increasing demand for organized and efficient parking."}, {"type": "p", "text": "The work focuses on the development of clear and organized technical drawings"}]}, "groups": [{"title": "Axonometric view", "text": [], "imgs": [{"img": "g/g30ax", "w": 2867, "h": 1747, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Site plan", "text": [], "imgs": [{"img": "g/g30si", "w": 2721, "h": 1637, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Architectural plans", "text": [], "imgs": [{"img": "g/g31a", "w": 2067, "h": 2308, "mw": 1433, "cap": ""}, {"img": "g/g31b", "w": 1878, "h": 2257, "mw": 1331, "cap": ""}, {"img": "g/g31c", "w": 1878, "h": 1917, "mw": 1567, "cap": ""}], "lay": "rows", "per": 3}, {"title": "Architectural Elevation", "text": [], "imgs": [{"img": "g/g32a", "w": 2636, "h": 706, "mw": 1600, "cap": ""}, {"img": "g/g32b", "w": 2670, "h": 690, "mw": 1600, "cap": ""}, {"img": "g/g32c", "w": 2935, "h": 716, "mw": 1600, "cap": ""}, {"img": "g/g32d", "w": 2670, "h": 704, "mw": 1600, "cap": ""}], "lay": "rows", "per": 2}, {"title": "Architectural Section", "text": [], "imgs": [{"img": "g/g33a", "w": 2587, "h": 1559, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}, {"title": "Structural Diagrams", "text": [], "imgs": [{"img": "g/g33s", "w": 2545, "h": 1785, "mw": 1600, "cap": ""}], "lay": "stack", "per": 2}]}, {"slug": "jacobs-house", "toc": "Reimagining the Jacobs House interior", "cat": "Interior Design", "start": "34", "meta": [["Precedent", "Frank Lloyd Wright’s Jacobs House"], ["Lens", "Contemporary Bauhaus"], ["Motto", "“Concrete Cool Meets Tropical Warmth”"], ["Focus", "Architectural interior perspective"]], "hero": {"img": "p34", "w": 4038, "h": 2340, "mw": 2200, "content": [{"type": "h", "text": "Reimagining the Jacobs House\nFrank Lloyd Wright"}, {"type": "p", "text": "Design philosophy centers on reimagining Frank Lloyd Wright’s Jacobs House through a contemporary Bauhaus lens. By blending historical architectural principles with modern-day sensibilities, we sought to create a space that honors Wright’s legacy while reflecting current cultural and environmental contexts."}, {"type": "p", "text": "“Concrete Cool Meets Tropical Warmth”"}, {"type": "p", "text": "This motto guided our material, spatial, and environmental decisions. We envisioned a home that strikes a balance between raw, structured modernism and the soft, sensory richness of nature."}, {"type": "p", "text": "The work focuses on the development of Architectural interior perspective"}]}, "groups": [{"title": "Architectural Perspective", "text": [], "imgs": [{"img": "img/p35-1", "w": 3000, "h": 1916, "mw": 1400, "cap": ""}, {"img": "img/p35-2", "w": 3000, "h": 1910, "mw": 1400, "cap": ""}, {"img": "img/p36-1", "w": 2990, "h": 1965, "mw": 1400, "cap": ""}, {"img": "img/p36-2", "w": 3000, "h": 1906, "mw": 1400, "cap": ""}, {"img": "img/p37-1", "w": 3000, "h": 1889, "mw": 1400, "cap": ""}, {"img": "img/p37-2", "w": 3000, "h": 1951, "mw": 1400, "cap": ""}], "lay": "rows", "per": 2}]}, {"slug": "sketches", "toc": "Freehand Architectural Sketches", "cat": "Freehand Drawing", "start": "38", "meta": [["Medium", "Freehand architectural sketches"]], "hero": {"img": "p38", "w": 3883, "h": 2340, "mw": 2200, "content": [{"type": "h", "text": "Freehand Architectural Sketches"}]}, "groups": [{"title": "Freehand Architectural Sketches", "text": [], "imgs": [{"img": "img/p39-1", "w": 3000, "h": 1434, "mw": 1400, "cap": ""}, {"img": "img/p39-2", "w": 1743, "h": 2355, "mw": 1036, "cap": ""}, {"img": "img/p39-3", "w": 3000, "h": 2062, "mw": 1400, "cap": ""}, {"img": "img/p39-4", "w": 3000, "h": 2079, "mw": 1400, "cap": ""}, {"img": "img/p39-5", "w": 1270, "h": 1703, "mw": 1044, "cap": ""}], "lay": "rows", "per": 2}]}], "seq": ["Existing Site Conditions", "Site Layers Analysis", "Evaluation Strategy", "Post Removal Condition", "Programmatic Zoning", "Spatial Connectors", "Architectural Articulation", "Lines and Planes Composition", "Finalized Form"], "legend": {"img": "g/g24s12", "w": 849, "h": 1025, "mw": 849, "cap": ""}};
+const PR=D.projects,LEG=D.legend;
+const LINKS={cv:'',pdf:''};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+const ttl=pr=>pr.hero.content.find(c=>c.type==='h')?.text||pr.toc;
+const one=t=>t.replace('\n',' ');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const FINE=matchMedia('(hover:hover) and (pointer:fine)').matches;
+const CATS=[...new Set(PR.map(p=>p.cat))];
+const DL='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>';
+const AR='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
+const cvA=(cls)=>LINKS.cv?`<a class="b ${cls}" href="${esc(LINKS.cv)}" target="_blank" rel="noopener">Download CV ${DL}</a>`:`<a class="b ${cls}" href="#about">View CV</a>`;
+
+// header menus
+$('mega').innerHTML=PR.map(p=>`<a href="#${p.slug}"><img src="img/${p.hero.img}-t.webp" alt="" loading="lazy"><span><b>${esc(p.toc)}</b><span class="sm">${esc(p.cat)}</span></span></a>`).join('')+`<a class="all" href="#work">View all work</a>`;
+$('mm').innerHTML=`<a href="#home">Home</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><div class="sm">Projects</div>`+PR.map(p=>`<a class="s" href="#${p.slug}">${esc(p.toc)}</a>`).join('')+`<div style="margin-top:24px">${cvA('dk')}</div>`;
+if(LINKS.cv){$('cvB').href=LINKS.cv;$('cvB').removeAttribute('aria-disabled')}else{const a=$('cvB');a.href='#about';a.removeAttribute('target');a.removeAttribute('aria-disabled');a.textContent='View CV'}
+
+let LB=[];
+const reg=(src,label)=>{LB.push({src,label});return LB.length-1};
+const pic=(n,w,mw,alt,lazy=true)=>`<img class="ld" src="${n}-m.webp" srcset="${n}-m.webp ${mw}w, ${n}.webp ${w}w" sizes="100vw" alt="${esc(alt)}" ${lazy?'loading="lazy"':''} decoding="async">`;
+const src1=(it)=>it.full?`${it.img}.webp`:`${it.img}-m.webp`;
+const fig=(it,label,cls='')=>{const l=it.cap||label;const i=reg(`${it.img}.webp`,l);
+  const im=it.full?`<img class="ld" src="${it.img}.webp" alt="${esc(l)}" loading="lazy">`:pic(it.img,it.w,it.mw,l);
+  return `<figure class="fig ${cls}" data-i="${i}" data-full="${it.img}.webp" tabindex="0" role="button" aria-label="Open ${esc(l)} full size" style="--ar:${(it.w/it.h).toFixed(4)}">${im}${it.cap?`<figcaption>${esc(it.cap)}</figcaption>`:''}</figure>`};
+
+function contact(){return `<section class="cta" id="contact" aria-label="Contact">
+  <h2>Let’s build<br>something together.</h2>
+  <p class="sub">Open to positions and collaborations in architecture, BIM and design.</p>
+  <div class="cg">
+    <div><span class="sm">Email</span><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sarawaelelayyan@gmail.com" target="_blank" rel="noopener">sarawaelelayyan@gmail.com</a><button class="cpy" data-copy="sarawaelelayyan@gmail.com">Copy email address</button></div>
+    <div><span class="sm">Phone</span><a href="tel:+962799823597">+962 7 9982 3597</a></div>
+    <div><span class="sm">Location</span><span class="v2">Amman, Jordan</span></div>
+  </div>
+  <div class="acts">${cvA('f')}<a class="b o" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sarawaelelayyan@gmail.com" target="_blank" rel="noopener">Email me ${AR}</a></div>
+  <div class="ft"><span>© Sara Wael Elayyan</span><span>Architectural Portfolio</span></div>
+</section>`}
+
+function workGrid(){
+  return `<div class="shd"><h2>Selected work</h2><div class="flt" role="group" aria-label="Filter projects">${['All',...CATS].map((c,i)=>`<button aria-pressed="${!i}" data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div></div>
+  <div class="wg">${PR.map((pr,i)=>`<a class="wc" href="#${pr.slug}" data-cat="${esc(pr.cat)}" aria-label="${esc(pr.toc)}"><img class="ld" src="img/${pr.hero.img}-t.webp" alt="" loading="lazy"><h3 class="ot">${esc(pr.toc)}</h3><span class="vc">${esc(pr.cat)}</span><span class="no">${pad(i+1)}</span><span class="zm">View</span></a>`).join('')}</div>`;
+}
+
+function home(){
+  LB=[];
+  const sl=PR.map((pr,i)=>`<div class="sl${i?'':' on'}"><img src="img/${pr.hero.img}.webp" alt="${esc(pr.toc)}" ${i?'loading="lazy"':'fetchpriority="high"'}></div>`).join('');
+  return `<section class="hero" aria-roledescription="carousel" aria-label="Selected projects">${sl}
+    <div class="hc"><div><h1>Sara Wael<br>Elayyan</h1>
+      <p>Architectural Engineering graduate from the University of Jordan — contextual design, spatial experience, materiality, and human-centered architecture.</p>
+      <div class="ha"><a class="b f" href="#work">View my work ${AR}</a><a class="b o" href="#about">About me</a><a class="b o" href="#contact">Contact</a></div></div>
+      <div class="hs"><a id="hl" href="#${PR[0].slug}">${esc(PR[0].toc)}</a><div class="ct"><span id="hn">01 / ${pad(PR.length)}</span><span class="bar"><i id="hb"></i></span><button id="hp" aria-label="Previous image">‹</button><button id="hx" aria-label="Next image">›</button></div></div>
+    </div></section>
+  <div class="pd">
+    <section class="sec" aria-label="About me"><div class="shd"><h2>About me</h2><a class="sm" href="#about" style="text-decoration:underline;text-underline-offset:3px">Full profile</a></div>
+      <div class="ab2"><p class="lead">Recent Architectural Engineering graduate from the University of Jordan, with a strong interest in contextual design, spatial experience, materiality, and human-centered architecture.</p>
+        <div><div class="kv">
+          <div><span class="sm">Education</span><p>Bachelor of Architectural Engineering, The University of Jordan, 2021 – 2026</p></div>
+          <div><span class="sm">Experience</span><p>Architectural Engineering Intern, Zaki Sayed Ahmad Co., July – September 2026</p></div>
+          <div><span class="sm">Recognition</span><p>Top 100 Finalist, Tamayouz Excellence Award 2026</p></div>
+          <div><span class="sm">Recognition</span><p>First Place, University Urban Design Competition, University of Jordan, 2025</p></div>
+          <div><span class="sm">Software</span><p>AutoCAD, Autodesk Revit, Lumion, D5 Render, Adobe Photoshop, Adobe Illustrator</p></div>
+          <div><span class="sm">Languages</span><p>Arabic — Native, English — Fluent</p></div>
+        </div>
+        <div class="acts">${cvA('dk')}<a class="b lt" href="#about">Full profile</a></div></div>
+      </div></section>
+    <section class="sec" id="work" aria-label="Selected work">${workGrid()}</section>
+  </div>${contact()}`;
+}
+
+function items(g){
+  const q=g.imgs;if(!q.length)return'';
+  if(g.lay==='rows'){const id='c'+(CID++);return `<div class="car"><div class="trk" id="${id}">${q.map(x=>fig(x,g.title)).join('')}</div><div class="cbar"><button data-cs="${id}:-1" aria-label="Previous image">‹</button><button data-cs="${id}:1" aria-label="Next image">›</button><span class="cc" data-cc="${id}">01 / ${pad(q.length)}</span><span class="tr"><i data-ct="${id}" style="width:${100/q.length}%"></i></span></div></div>`}
+  return `<div class="ims">${q.map(x=>fig(x,g.title,'fr')).join('')}</div>${FINE?'<div class="hint"><span class="dk">Hover a drawing to magnify it</span><span>Click to view full size</span></div>':''}`;
+}
+let VW=[],CID=0;
+function viewer(g,k){
+  const q=g.imgs, vid='v'+k, ar=Math.max(...q.map(x=>x.w/x.h));
+  VW.push({id:vid,items:q.map(x=>({src:`${x.img}.webp`,label:`${g.title} — ${x.cap}`}))});
+  return `<div class="vw" data-v="${vid}">
+    <div><div class="stg" data-stage="${vid}" role="button" tabindex="0" aria-label="Open current step full size" style="aspect-ratio:${ar.toFixed(3)}">${q.map((x,j)=>`<img src="${src1(x)}" alt="${esc(x.cap)}" class="${j?'':'on'}" ${j>1?'loading="lazy"':''}>`).join('')}</div>
+      ${g.x==='legend'?`<div class="leg fig" data-i="${reg(`${LEG.img}.webp`,'Legend')}"><img src="${LEG.img}-m.webp" alt="Legend" loading="lazy" style="max-height:220px;width:auto"></div>`:''}</div>
+    <div><ol class="stl">${q.map((x,j)=>`<li><button type="button" data-st="${vid}:${j}" ${j?'':'aria-current="step"'}><span>${pad(j+1)}</span>${esc(x.cap)}</button></li>`).join('')}</ol>
+      <div class="stb"><i style="width:${100/q.length}%"></i></div>
+      <div class="stc"><button data-sp="${vid}:-1" aria-label="Previous step">‹</button><button data-sp="${vid}:1" aria-label="Next step">›</button><button data-play="${vid}">Play</button><span class="pg2">01 / ${pad(q.length)}</span></div></div>
+  </div>`;
+}
+function head(g,num,full){const bd=g.text.length?`<div class="bd">${g.text.map(c=>c.type==='strong'?`<p><strong>${esc(c.text)}</strong></p>`:`<p>${esc(c.text)}</p>`).join('')}</div>`:'';
+  return full?`<div class="fwh ${bd?'':'nb'}"><div><div class="no">${pad(num)}</div><h2>${esc(g.title)}</h2></div>${bd}</div>`:`<div class="tx"><div class="no">${pad(num)}</div><h2>${esc(g.title)}</h2>${bd}</div>`}
+function project(pr){
+  LB=[];VW=[];CID=0;
+  const i=PR.indexOf(pr),prev=PR[(i-1+PR.length)%PR.length],next=PR[(i+1)%PR.length],h=pr.hero,t=ttl(pr);
+  const h0=reg(`img/${h.img}.webp`,one(t));
+  let side=0;
+  const secs=pr.groups.map((g,k)=>{
+    const full=g.lay!=='stack'||g.imgs.some(x=>x.w/x.h>2.1)||!g.text.length&&g.imgs.length>1;
+    const body=g.lay==='steps'?viewer(g,k)+(g.after?`<div class="ims" style="margin-top:clamp(28px,3.4vw,48px)"><div class="sm" style="margin-bottom:-4px">All steps together</div>${fig(g.after,g.title,'fr')}</div>`:''):items(g);
+    if(full||g.lay==='steps')return `<section class="gs" id="s${k}">${head(g,k+1,true)}${body}</section>`;
+    side=(side+1)%3;
+    if(side===0){const bd=g.text.length?`<div class="bd">${g.text.map(c=>c.type==='strong'?`<p><strong>${esc(c.text)}</strong></p>`:`<p>${esc(c.text)}</p>`).join('')}</div>`:'<div></div>';
+      return `<section class="gs" id="s${k}">${body}<div class="bl"><div><div class="no sm">${pad(k+1)}</div><h2 style="font-size:clamp(26px,2.4vw,40px);line-height:1.05;margin-top:8px">${esc(g.title)}</h2></div>${bd}</div></section>`}
+    return `<section class="gs" id="s${k}"><div class="sp ${side===1?'':'r'}"><div>${body}</div>${head(g,k+1,false)}</div></section>`;
+  }).join('');
+  const nv=(x,l)=>`<a href="#${x.slug}"><span class="sm">${l}</span><div class="im"><img src="img/${x.hero.img}-t.webp" alt="" loading="lazy"></div><b>${esc(x.toc)}</b></a>`;
+  return `<section class="pjh0 fig" data-i="${h0}" role="button" tabindex="0" aria-label="Open cover image full size"><img src="img/${h.img}.webp" srcset="img/${h.img}-m.webp ${h.mw}w, img/${h.img}.webp ${h.w}w" sizes="100vw" alt="${esc(one(t))}" fetchpriority="high">
+      <div class="cap"><span class="sm">${pad(i+1)} / ${pad(PR.length)} — ${esc(pr.cat)}${pr.tag?', '+esc(pr.tag):''}</span><h1>${esc(t)}</h1></div></section>
+    <div class="pd"><section class="pji"><div class="tx2">${h.content.filter(c=>c.type!=='h').map(c=>`<p>${esc(c.text)}</p>`).join('')}</div>
+      <dl class="mtb">${pr.meta.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></section></div>
+    <nav class="toc" aria-label="Project sections"><div class="in pd">${pr.groups.map((g,k)=>`<button data-go="s${k}">${esc(g.title)}</button>`).join('')}</div><span class="pr" id="tpr"></span></nav>
+    <div class="pd">${secs}
+    <nav class="pn" aria-label="More projects">${nv(prev,'Previous project')}${nv(next,'Next project')}</nav></div>${contact()}`;
+}
+
+function about(){
+  LB=[];
+  const sk=PR[0].hero;const ai=reg(`img/${sk.img}.webp`,PR[0].toc);
+  let RN=0;const R=(h,c)=>`<details ${RN++<2?'open':''}><summary>${h}<i aria-hidden="true">+</i></summary><div class="bx">${c}</div></details>`;
+  return `<div class="pd"><section class="abt">
+    <div><h1>About</h1><figure class="fig pic" data-i="${ai}" tabindex="0" role="button" aria-label="Open image full size">${pic('img/'+sk.img,sk.w,sk.mw,PR[0].toc,false)}</figure></div>
+    <div><p class="lead">Recent Architectural Engineering graduate from the University of Jordan, with a strong interest in contextual design, spatial experience, materiality, and human-centered architecture. Skilled in conceptual development, site analysis, architectural representation, digital modeling, and visual storytelling, with the ability to transform research and programmatic needs into thoughtful, functional, and visually refined design solutions. Motivated to contribute creativity, technical precision, and a fresh architectural perspective to professional practice.</p>
+      <div class="acts">${cvA('dk')}<a class="b lt" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sarawaelelayyan@gmail.com" target="_blank" rel="noopener">Email me</a><a class="b lt" href="#work">View my work</a></div>
+      <div class="sch">
+      ${R('Education','<p>Bachelor of Architectural Engineering</p><p class="s">The University of Jordan — Amman, Jordan, 2021 – 2026</p>')}
+      ${R('Experience','<p>Architectural Engineering Intern — Zaki Sayed Ahmad Co.</p><p class="s">Amman, Jordan, July – September 2026</p><ul><li>Reusable parametric Revit families</li><li>BIM-based architectural modeling</li><li>Architectural documentation and technical drawings</li><li>Construction-site activities and visits</li><li>Material installation and construction sequencing</li><li>Architectural detailing</li></ul>')}
+      ${R('Awards','<p>Top 100 Finalist, Tamayouz Excellence Award 2026</p><p>First Place, University Urban Design Competition, University of Jordan, 2025</p>')}
+      ${R('Workshops and Experience','<p>Collaborative Urban Design Charrette</p><p class="s">In partnership with the American University in the Middle East.</p><p style="margin-top:12px">Collaborative Design Workshop</p><p class="s">Held at the University of Jordan to reimagine Iraq Al-Amir through heritage, landscape, and community-based design approaches.</p>')}
+      ${R('Software Proficiency','<div class="tags"><span>AutoCAD</span><span>Autodesk Revit</span><span>Lumion</span><span>D5 Render</span><span>Adobe Photoshop</span><span>Adobe Illustrator</span></div>')}
+      ${R('Personal Skills','<div class="tags"><span>Team Collaboration</span><span>Leadership and Communication</span><span>Deadline Management</span><span>Critical and Analytical Thinking</span><span>Attention to Detail</span><span>Problem Solving</span><span>Design Thinking</span><span>Organization and Task Management</span><span>Adaptability and Continuous Learning</span></div>')}
+      ${R('Languages','<p>Arabic — Native</p><p>English — Fluent</p>')}
+      ${R('Contact Information','<p>DOB : 01-04-2003</p><p>Email: <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sarawaelelayyan@gmail.com" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:3px">sarawaelelayyan@gmail.com</a></p><p>Phone: <a href="tel:+962799823597">+962 7 9982 3597</a></p><p>Location: Amman, Jordan</p>')}
+      </div></div></section></div>${contact()}`;
+}
+
+// ---------- behaviour
+let tm=null,hi=0;
+function slide(n){const s=document.querySelectorAll('.sl');if(!s.length)return;hi=(n+s.length)%s.length;s.forEach((e,k)=>e.classList.toggle('on',k===hi));$('hn').textContent=`${pad(hi+1)} / ${pad(s.length)}`;const a=$('hl');a.textContent=PR[hi].toc;a.href='#'+PR[hi].slug;const b=$('hb');b.classList.remove('run');void b.offsetWidth;if(!RM)b.classList.add('run');clearTimeout(tm);if(!RM)tm=setTimeout(()=>slide(hi+1),6500)}
+const VS={};let plays={};
+function step(vid,n){const v=VW.find(x=>x.id===vid);if(!v)return;const N=v.items.length;const j=(n+N)%N;VS[vid]=j;
+  const root=document.querySelector(`[data-v="${vid}"]`);root.querySelectorAll('.stg img').forEach((e,k)=>e.classList.toggle('on',k===j));
+  root.querySelectorAll('.stl button').forEach((e,k)=>k===j?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current'));
+  root.querySelector('.stb i').style.width=((j+1)/N*100)+'%';root.querySelector('.pg2').textContent=`${pad(j+1)} / ${pad(N)}`}
+function play(vid,on){clearInterval(plays[vid]);delete plays[vid];const b=document.querySelector(`[data-play="${vid}"]`);if(b)b.textContent=on?'Pause':'Play';if(on){plays[vid]=setInterval(()=>{const v=VW.find(x=>x.id===vid);step(vid,(VS[vid]||0)+1);if(VS[vid]===v.items.length-1)play(vid,false)},1600)}}
+function stopAll(){Object.keys(plays).forEach(v=>play(v,false))}
+let so=null;
+function after(){
+  document.querySelectorAll('.trk').forEach(t=>t.addEventListener('scroll',()=>{const fs=[...t.children];const x=t.scrollLeft;let i=fs.findIndex(f=>f.offsetLeft-fs[0].offsetLeft>=x-20);if(t.scrollLeft+t.clientWidth>=t.scrollWidth-4)i=fs.length-1;if(i<0)i=0;const c=document.querySelector(`[data-cc="${t.id}"]`);if(c)c.textContent=`${pad(i+1)} / ${pad(fs.length)}`;const b=document.querySelector(`[data-ct="${t.id}"]`);if(b)b.style.width=((i+1)/fs.length*100)+'%'},{passive:true}));
+  document.querySelectorAll('img.ld').forEach(m=>{if(m.complete)m.classList.add('ok');else{m.addEventListener('load',()=>m.classList.add('ok'),{once:true});m.addEventListener('error',()=>m.classList.add('ok'),{once:true})}});
+  so?.disconnect();const tb=[...document.querySelectorAll('.toc button')];
+  if(tb.length){so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){tb.forEach(b=>{const on=b.dataset.go===e.target.id;b.classList.toggle('on',on);if(on)b.scrollIntoView({block:'nearest',inline:'center',behavior:RM?'auto':'smooth'})})}}),{rootMargin:'-35% 0px -60% 0px'});document.querySelectorAll('.gs').forEach(s=>so.observe(s))}
+}
+function hdr(){const hd=$('hd');const overlay=!!document.querySelector('.hero,.pjh0');hd.classList.toggle('ov',overlay);hd.classList.toggle('sc',scrollY>innerHeight*0.6)}
+addEventListener('scroll',()=>{hdr();const p=$('tpr');if(p){const h=document.documentElement;p.style.width=(scrollY/(h.scrollHeight-innerHeight)*100)+'%'}},{passive:true});
+function route(){
+  const h=location.hash.slice(1)||'home',pr=PR.find(p=>p.slug===h);
+  closeLb();clearTimeout(tm);stopAll();closeMenus();
+  let html,t;
+  if(pr){html=project(pr);t=one(ttl(pr))}else if(h==='about'){html=about();t='About'}else{html=home();t=''}
+  $('main').innerHTML=`<div class="v">${html}</div>`;
+  document.title=t?`${t} — Sara Wael Elayyan`:'Sara Wael Elayyan — Architectural Portfolio';
+  document.querySelectorAll('.nv>a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.r===h));
+  after();hdr();
+  if(document.querySelector('.sl'))slide(0);
+  if(h==='work'||h==='contact')requestAnimationFrame(()=>$(h).scrollIntoView({behavior:'instant'}));else{scrollTo(0,0);if(pr||h==='about')$('main').focus({preventScroll:true})}
+}
+addEventListener('hashchange',route);
+
+const lb=$('lb'),lbs=$('lbs'),lbi=$('lbi');let li=0,LL=LB;
+function show(i,list=LB){LL=list;if(!list.length)return;li=(i+list.length)%list.length;const it=list[li];lbs.classList.remove('z');$('lbz').textContent='Zoom';lbi.src=it.src;lbi.alt=it.label;$('lbt').textContent=`${it.label}  —  ${li+1} / ${list.length}`;lb.hidden=false;document.body.style.overflow='hidden';$('lbx').focus()}
+function closeLb(){if(lb.hidden)return;lb.hidden=true;lbi.removeAttribute('src');document.body.style.overflow=''}
+function zoom(e){const on=!lbs.classList.contains('z');let fx=.5,fy=.5;if(e&&e.clientX!=null){const r=lbi.getBoundingClientRect();fx=(e.clientX-r.left)/r.width;fy=(e.clientY-r.top)/r.height}lbs.classList.toggle('z',on);$('lbz').textContent=on?'Fit':'Zoom';if(on){lbs.scrollLeft=lbi.scrollWidth*fx-lbs.clientWidth/2;lbs.scrollTop=lbi.scrollHeight*fy-lbs.clientHeight/2}}
+$('lbx').onclick=closeLb;$('lbn').onclick=()=>show(li+1,LL);$('lbp').onclick=()=>show(li-1,LL);$('lbz').onclick=()=>zoom();
+lbs.addEventListener('click',e=>{if(e.target===lbi)zoom(e);else closeLb()});
+
+function closeMenus(){$('mega').classList.remove('on');$('wk').setAttribute('aria-expanded','false');$('mm').classList.remove('on');$('mb').setAttribute('aria-expanded','false');$('hd').classList.remove('open');document.body.style.overflow=lb.hidden?'':document.body.style.overflow}
+$('wk').onclick=e=>{e.stopPropagation();const o=!$('mega').classList.contains('on');closeMenus();if(o){$('mega').classList.add('on');$('wk').setAttribute('aria-expanded','true');$('hd').classList.add('open')}};
+$('mb').onclick=e=>{e.stopPropagation();const o=!$('mm').classList.contains('on');closeMenus();if(o){$('mm').classList.add('on');$('mb').setAttribute('aria-expanded','true');$('hd').classList.add('open')}};
+
+document.addEventListener('click',e=>{
+  if(($('mega').classList.contains('on')||$('mm').classList.contains('on'))&&!e.target.closest('#mega,#mm,#wk,#mb')){closeMenus()}
+  if(e.target.closest('#mega a,#mm a'))closeMenus();
+  const stg=e.target.closest('[data-stage]');if(stg){const v=VW.find(x=>x.id===stg.dataset.stage);show(VS[v.id]||0,v.items);return}
+  const f=e.target.closest('.fig');if(f&&f.dataset.i!=null){show(+f.dataset.i);return}
+  const fb=e.target.closest('[data-f]');if(fb){const all=fb.dataset.f==='All';document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===fb));document.querySelectorAll('.wc').forEach(c=>c.hidden=!(all||c.dataset.cat===fb.dataset.f));return}
+  const go=e.target.closest('[data-go]');if(go){$(go.dataset.go)?.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});return}
+  const st=e.target.closest('[data-st]');if(st){const[v,j]=st.dataset.st.split(':');play(v,false);step(v,+j);return}
+  const sp=e.target.closest('[data-sp]');if(sp){const[v,d]=sp.dataset.sp.split(':');play(v,false);step(v,(VS[v]||0)+ +d);return}
+  const cs=e.target.closest('[data-cs]');if(cs){const[id,d]=cs.dataset.cs.split(':');const t=$(id);const fs=[...t.children];const x=t.scrollLeft;let i=fs.findIndex(f=>f.offsetLeft-t.offsetLeft>=x-5);if(i<0)i=0;const n=Math.max(0,Math.min(fs.length-1,i+ +d));t.scrollTo({left:fs[n].offsetLeft-fs[0].offsetLeft,behavior:RM?'auto':'smooth'});return}
+  const pl=e.target.closest('[data-play]');if(pl){const v=pl.dataset.play;play(v,!plays[v]);return}
+  const b=e.target.closest('button');
+  if(b?.id==='hx')slide(hi+1);if(b?.id==='hp')slide(hi-1);
+  if(b?.dataset.copy){try{navigator.clipboard.writeText(b.dataset.copy).then(()=>b.textContent='Copied',()=>b.textContent=b.dataset.copy)}catch(_){b.textContent=b.dataset.copy}}
+});
+document.addEventListener('keydown',e=>{
+  if(!lb.hidden){if(e.key==='Escape')closeLb();else if(e.key==='ArrowRight')$('lbn').click();else if(e.key==='ArrowLeft')$('lbp').click();return}
+  if(e.key==='Escape'){closeMenus();return}
+  const vw=e.target.closest&&e.target.closest('.vw');if(vw&&(e.key==='ArrowRight'||e.key==='ArrowLeft')&&!e.target.matches('input')){const v=vw.dataset.v;play(v,false);step(v,(VS[v]||0)+(e.key==='ArrowRight'?1:-1));e.preventDefault();return}
+  const stg=e.target.closest&&e.target.closest('[data-stage]');if(stg&&(e.key==='Enter'||e.key===' ')){e.preventDefault();stg.click();return}
+  const f=e.target.closest&&e.target.closest('.fig');if(f&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+f.dataset.i)}
+});
+
+// magnifier lens over drawings
+const lens=$('lens');
+if(FINE){
+  let cur=null,big=null;
+  document.addEventListener('pointermove',e=>{
+    const f=e.target.closest('.fr');
+    if(!f){if(cur){lens.classList.remove('on');cur=null}return}
+    const im=f.querySelector('img');const r=im.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom){lens.classList.remove('on');return}
+    if(cur!==f){cur=f;big=f.dataset.full;lens.style.backgroundImage=`url("${big}")`}
+    const Z=Math.max(2.2,Math.min(4,(im.naturalWidth||r.width*2)/r.width));
+    lens.style.backgroundSize=`${r.width*Z}px ${r.height*Z}px`;
+    const x=(e.clientX-r.left)*Z-110,y=(e.clientY-r.top)*Z-110;
+    lens.style.backgroundPosition=`${-x}px ${-y}px`;lens.style.left=e.clientX+'px';lens.style.top=e.clientY+'px';lens.classList.add('on');
+  },{passive:true});
+  addEventListener('scroll',()=>lens.classList.remove('on'),{passive:true});
+}
+route();
+}
+</script>
+</body>
+</html>
